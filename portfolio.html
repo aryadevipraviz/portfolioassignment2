@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table th {
+            background: #003366;
+            color: white;
+        }
+
+        table th,
+        table td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        table tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>My Personal Portfolio</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+
+        <img src="images/profile.jpeg" alt="Profile Picture">
+
+        <p>
+            Hello! My name is Arya Devi. I am a PHP and Laravel
+            Developer interested in web development and software
+            engineering. I enjoy creating user-friendly web
+            applications and learning new technologies.
+        </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Laravel Inventory Management System</h3>
+            <p>
+                A web application developed using Laravel and
+                PostgreSQL for managing inventory and stock records.
+            </p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project">
+            <h3>Generator Maintenance Tracking System</h3>
+            <p>
+                Laravel-based application used to track generator
+                maintenance schedules and reports.
+            </p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project">
+            <h3>Laravel Product Listing Application</h3>
+            <p>
+                Product listing website developed using LAravel,
+                javascript,ajax.
+            </p>
+            <a href="#">View Project</a>
+        </div>
+    </section>
+    <section id="education">
+
+        <h2>Education Details</h2>
+
+        <table border="1" width="100%" cellpadding="10">
+
+            <thead>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                    <th>Percentage/CGPA</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>BTECH</td>
+                    <td>Younus College Kollam</td>
+                    <td>2024</td>
+                    <td>85%</td>
+                </tr>
+
+                <tr>
+                    <td>Higher Secondary</td>
+                    <td>E.V.H.S.S School</td>
+                    <td>2021</td>
+                    <td>88%</td>
+                </tr>
+
+                <tr>
+                    <td>SSLC</td>
+                    <td>M.T.G.H.S School</td>
+                    <td>2019</td>
+                    <td>90%</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <label>Name :</label>
+            <input type="text" name="name" required>
+            <br><br>
+            <label>Email :</label>
+            <input type="email" name="email" required>
+            <br><br>
+
+            <label>Department :</label>
+            <select name="department" required style="width: 150px;">
+                <option value="">Select Department</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Information Technology">Information Technology</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Mechanical">Mechanical</option>
+            </select>
+
+            <br><br>
+
+            <label>Gender :</label><br>
+
+            <input type="radio" name="gender" value="Male" required>
+            Male
+
+            <input type="radio" name="gender" value="Female">
+            Female
+
+            <input type="radio" name="gender" value="Other">
+            Other
+
+            <br><br>
+
+            <label>Skills :</label><br>
+
+            <input type="checkbox" name="skills[]" value="HTML">
+            HTML
+
+            <input type="checkbox" name="skills[]" value="CSS">
+            CSS
+
+            <input type="checkbox" name="skills[]" value="JavaScript">
+            JavaScript
+
+            <input type="checkbox" name="skills[]" value="Laravel">
+            Laravel
+
+            <br><br>
+
+            <label>Subject :</label>
+            <input type="text" name="subject" required>
+            <br><br>
+
+            <label>Message</label>
+            <textarea rows="5" required></textarea>
+            <br><br>
+
+            <button type="submit" style="color: #003366;background-color: blueviolet;">Send Message</button>
+
+        </form>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Portfolio Website</p>
+    </footer>
+
+</body>
+
+</html>
